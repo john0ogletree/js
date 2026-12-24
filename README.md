@@ -2,26 +2,23 @@
 
 The shared scripts for the jao.life sites, served at [js.jao.life](https://js.jao.life).
 
+- `site.js` — the shared page helpers: the Auto/Light/Dark theme switch, copy buttons, share buttons and print buttons. The theme choice is stored in the browser only, under `jao-theme` in local storage, and is never sent anywhere.
 - `CNAME` — the custom domain.
 - `404.html` — the not-found page for this site, using the shared error page styles from `css.jao.life`.
 - `CHANGELOG.md` — notable changes, with Eastern Time blocks.
 - `.github/workflows/signal-updates.yml` — checks that a site change comes with a new changelog block, then tells the Updates site to sync.
 
-The shared page helpers still load from `https://css.jao.life/site.js`. Add new shared scripts to this repo.
-
 ## Use
 
-Load a script on a page:
+Load the shared helpers on every page, in the head after the stylesheet:
 
 ```html
-<script src="https://js.jao.life/NAME.js"></script>
+<script src="https://js.jao.life/site.js?v=1"></script>
 ```
 
-Add the version in the address, such as `NAME.js?v=1`, and raise it when a new script must show at once. GitHub Pages keeps files in the browser for 10 minutes without it.
+Allow the host in the content security policy: `script-src https://js.jao.life`. Pages that load more scripts list each host, such as `https://banner.jao.life` and `https://tip.jao.life`. Raise the version number in the address when a change must show at once. GitHub Pages keeps files in the browser for 10 minutes without it.
 
-Allow the host in the content security policy: `script-src https://js.jao.life`. Pages that load more scripts list each host, such as `https://banner.jao.life` and `https://tip.jao.life`.
-
-Pages with a service worker keep each script in the cache list (`sw.js`). Add the script there too, so it still works with no network, and bump the cache name.
+Pages with a service worker keep each script in the cache list (`sw.js`). Add the script there too, with the same `?v=` address, so the stored copy matches the page and works with no network, and bump the cache name. The script adds the Auto, Light and Dark buttons to the page footer and handles `[data-copy]`, `[data-share]` and `[data-print]` buttons. With no script the pages still work and follow the device theme.
 
 ## Rules
 
