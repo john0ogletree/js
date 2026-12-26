@@ -6,7 +6,6 @@ The shared scripts for the jao.life sites, served at [js.jao.life](https://js.ja
 - `CNAME` — the custom domain.
 - `404.html` — the not-found page for this site, using the shared error page styles from `css.jao.life`.
 - `CHANGELOG.md` — notable changes, with Eastern Time blocks.
-- `.github/workflows/signal-updates.yml` — checks that a site change comes with a new changelog block, then tells the Updates site to sync.
 
 ## Use
 
@@ -25,6 +24,4 @@ Pages with a service worker keep each script in the cache list (`sw.js`). Add th
 - Write simple scripts with no build step and no packages.
 - Keep scripts small and test them on the pages that load them. A shared script runs with the trust of every page that loads it.
 - Do not add cookies or tracking. Store choices in the browser only when a page needs them.
-- When you change a script, bump its version on each page that loads it, update `CHANGELOG.md` and add the note to the root `CHANGELOG.md`.
-- Add a `## YYYY-MM-DD` date and a `### HH:MM ET` block with `- ` bullets for each site change. A push that changes site files without a new block fails the workflow. Keep the text of past entries.
-- The workflow needs the `UPDATES_DISPATCH_TOKEN` secret in this repo to update the Updates site at once. Without it, the Updates site picks up the change on its 15-minute schedule.
+- When you change a script, bump its version on each page that loads it and update `CHANGELOG.md`.
