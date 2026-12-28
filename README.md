@@ -25,7 +25,7 @@ A script is a set of instructions for the browser. These scripts add common butt
 
 ## How to use it
 
-Load the shared helpers on every page, in the head after the style sheet:
+Load the shared helpers on the pages that use them, in the head after the style sheet:
 
 ```html
 <script src="https://js.jao.life/site.js?v=1"></script>
