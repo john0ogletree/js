@@ -2,6 +2,12 @@
 
 Notable changes to the shared scripts at js.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-29
+
+### 18:00 ET
+
+- Use utility classes and data attributes instead of class names: the theme switch group is marked `data-theme-switch`, the copy/share label is found by `[data-action-label]`, and the switch buttons get the shared button utilities. Update the README and the shared 404 page.
+
 ## 2026-12-24
 
 ### 18:20 ET
