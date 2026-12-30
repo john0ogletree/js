@@ -4,6 +4,10 @@ Notable changes to the shared scripts at js.jao.life. Dates and times are Easter
 
 ## 2026-12-30
 
+### 13:51 ET
+
+- Move the shared scripts to `https://john0ogletree.github.io/js/`, remove the custom domain and CNAME file, and update README links.
+
 ### 09:03 ET
 
 - Restore the theme switch and action button class names used with the regular style sheet.
