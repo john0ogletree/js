@@ -45,7 +45,7 @@
     var place = document.querySelector('footer') || document.querySelector('[data-site-foot]');
     if (!place || place.querySelector('[data-theme-switch]')) return;
     var group = document.createElement('div');
-    group.className = 'flex flex-wrap items-center justify-center gap-6px my-6px mx-auto print:display-none';
+    group.className = 'flex flex-wrap items-center justify-center gap-6px mt-6px mx-auto print:display-none';
     group.setAttribute('data-theme-switch', '');
     group.setAttribute('role', 'group');
     group.setAttribute('aria-label', 'Theme');
@@ -55,7 +55,7 @@
       button.type = 'button';
       button.setAttribute('data-theme-choice', choice);
       button.setAttribute('aria-pressed', 'false');
-      button.className = 'min-h-44px min-w-44px px-12px border-1px-solid-hairline rounded-pill bg-panel-soft text-secondary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 cursor-pointer transition-border-bg-color-0-15s-ease aria-pressed-true-border-accent-soft aria-pressed-true-bg-accent-soft aria-pressed-true-text-primary-soft aria-pressed-true-font-semibold focus-visible-outline-accent-2 motion-reduce:transition-none-2';
+      button.className = 'min-h-44px min-w-44px px-12px py-0 border-1px-solid-hairline rounded-pill bg-panel-soft text-secondary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 cursor-pointer transition-border-bg-color-0-15s-ease aria-pressed-true-border-accent-soft aria-pressed-true-bg-accent-soft aria-pressed-true-text-primary-soft aria-pressed-true-font-semibold focus-visible-outline-accent-2 motion-reduce:transition-none-2';
       button.textContent = CHOICES[i][1];
       group.appendChild(button);
     }
