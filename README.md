@@ -1,10 +1,10 @@
 # john0ogletree.github.io/js
 
-The shared helper scripts for the jao.life sites, served at [john0ogletree.github.io/js](https://john0ogletree.github.io/js).
+The shared helper scripts for the john0ogletree.github.io sites, served at [john0ogletree.github.io/js](https://john0ogletree.github.io/js).
 
 ## In plain words
 
-This repo holds small scripts that many jao.life pages use.
+This repo holds small scripts that many john0ogletree.github.io pages use.
 A script is a set of instructions for the browser. These scripts add common buttons and save the theme choice.
 
 ## Words used here
