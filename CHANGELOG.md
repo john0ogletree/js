@@ -2,6 +2,12 @@
 
 Notable changes to the shared scripts at js.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-30
+
+### 09:03 ET
+
+- Restore the theme switch and action button class names used with the regular style sheet.
+
 ## 2026-12-29
 
 ### 23:11 ET

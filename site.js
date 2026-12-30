@@ -26,7 +26,7 @@
     } else {
       root.removeAttribute('data-theme');
     }
-    var buttons = document.querySelectorAll('[data-theme-switch] button[data-theme-choice]');
+    var buttons = document.querySelectorAll('.theme-switch button[data-theme-choice]');
     for (var i = 0; i < buttons.length; i++) {
       var on = buttons[i].getAttribute('data-theme-choice') === choice;
       buttons[i].setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -42,11 +42,10 @@
   }
 
   function buildSwitch() {
-    var place = document.querySelector('footer') || document.querySelector('[data-site-foot]');
-    if (!place || place.querySelector('[data-theme-switch]')) return;
+    var place = document.querySelector('footer') || document.querySelector('.site-foot');
+    if (!place || place.querySelector('.theme-switch')) return;
     var group = document.createElement('div');
-    group.className = 'flex flex-wrap items-center justify-center gap-6px mt-6px mx-auto print:display-none';
-    group.setAttribute('data-theme-switch', '');
+    group.className = 'theme-switch';
     group.setAttribute('role', 'group');
     group.setAttribute('aria-label', 'Theme');
     for (var i = 0; i < CHOICES.length; i++) {
@@ -55,7 +54,6 @@
       button.type = 'button';
       button.setAttribute('data-theme-choice', choice);
       button.setAttribute('aria-pressed', 'false');
-      button.className = 'min-h-44px min-w-44px px-12px py-0 border-1px-solid-hairline rounded-pill bg-panel-soft text-secondary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 cursor-pointer transition-border-bg-color-0-15s-ease aria-pressed-true-border-accent-soft aria-pressed-true-bg-accent-soft aria-pressed-true-text-primary-soft aria-pressed-true-font-semibold focus-visible-outline-accent-2 motion-reduce:transition-none-2';
       button.textContent = CHOICES[i][1];
       group.appendChild(button);
     }
@@ -64,7 +62,7 @@
   }
 
   function flash(button, text) {
-    var label = button.querySelector('[data-action-label]');
+    var label = button.querySelector('.action-label');
     if (!label) return;
     if (!button.dataset.originalLabel) button.dataset.originalLabel = label.textContent;
     label.textContent = text;
@@ -101,7 +99,7 @@
   function onClick(event) {
     var target = event.target;
 
-    var themeButton = target && target.closest ? target.closest('[data-theme-switch] button[data-theme-choice]') : null;
+    var themeButton = target && target.closest ? target.closest('.theme-switch button[data-theme-choice]') : null;
     if (themeButton) {
       saveTheme(themeButton.getAttribute('data-theme-choice') || 'auto');
       return;

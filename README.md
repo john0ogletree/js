@@ -39,7 +39,7 @@ Raise the version number in the address when a change must show at once. GitHub 
 
 Pages with a service worker keep each script in the list of saved files in `sw.js`. Add the script there too, with the same `?v=` address, so the stored copy matches the page and works with no network. Then change the name of the saved copy (the cache name).
 
-The script adds the **Auto**, **Light**, and **Dark** buttons to the page footer, styled with utility classes and marked with `data-theme-switch` and `data-theme-choice`. It also handles `[data-copy]`, `[data-share]`, and `[data-print]` buttons; the text that changes after a copy or share is marked with `data-action-label`.
+The script adds the **Auto**, **Light**, and **Dark** buttons to the page footer. It also handles `[data-copy]`, `[data-share]`, and `[data-print]` buttons.
 With no script, the pages still work and follow the device theme.
 
 ## Rules for changing these scripts
