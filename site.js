@@ -1,4 +1,4 @@
-// Shared page helpers for the jao.life sites: the Auto/Light/Dark theme
+// Shared page helpers for the john0ogletree.github.io sites: the Auto/Light/Dark theme
 // switch, copy buttons, share buttons and print buttons.
 //
 // Theme: the choice is stored in this browser only, under the key "jao-theme".
